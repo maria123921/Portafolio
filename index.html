@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — María Luisa López Hernández</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Portafolio de proyectos web, móvil e IoT." />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Inicio">MLH</a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a class="btn" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>María Luisa <span class="accent">López Hernández</span></h1>
+        <p class="lead">
+          Desarrollo web/móvil con <strong>Angular</strong> y <strong>Ionic</strong>, bases de datos <strong>MySQL</strong> y proyectos <strong>IoT</strong> con Arduino.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          <a class="btn ghost" href="#contacto">Hablemos</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="avatar" aria-hidden="true">ML</div>
+        <ul class="meta">
+          <li><b>Rol:</b> Desarrolladora de Sistemas</li>
+          <li><b>Correo:</b> <a href="mailto:20193l001062@utcv.edu.mx">20193L001062@utcv.edu.mx</a></li>
+          <li><b>Tel.:</b> <a href="tel:+522711936914">271 193 69 14</a></li>
+          <li><b>Ubicación:</b> Cuitláhuac, Ver.</li>
+          <li><b>Stack:</b> Angular · Ionic · JS · PHP · MySQL · Arduino</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="section" aria-labelledby="t-proyectos">
+    <div class="wrap">
+      <h2 class="title" id="t-proyectos">Proyectos</h2>
+
+      <!-- REJILLA DE PROYECTOS -->
+      <div class="proj-grid">
+        <!-- Proyecto 1 -->
+        <article class="proj">
+          <!-- Opcional: imagen del proyecto -->
+          <!-- <img class="proj-img" src="images/panales.jpg" alt="E-commerce de pañales en Angular" /> -->
+          <div class="proj-body">
+            <div class="chips">
+              <span class="chip">Angular</span><span class="chip">MySQL</span>
+            </div>
+            <h3>E-commerce de pañales</h3>
+            <p>SPA para catálogo y pedidos con panel de administración.</p>
+            <ul class="list">
+              <li>CRUD de productos y órdenes, roles y autenticación.</li>
+              <li>API propia + persistencia en MySQL.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="proj">
+          <!-- <img class="proj-img" src="images/3r.jpg" alt="Prototipo 3R con Arduino" /> -->
+          <div class="proj-body">
+            <div class="chips">
+              <span class="chip">Arduino</span><span class="chip">IoT</span>
+            </div>
+            <h3>3R — Reduce, Reutiliza, Recicla</h3>
+            <p>Prototipo con sensores y actuadores para clasificar materiales y registrar eventos.</p>
+            <ul class="list">
+              <li>Lectura de sensores y control de actuadores.</li>
+              <li>Registro de métricas y visualización básica.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="proj">
+          <!-- <img class="proj-img" src="images/cogollero.jpg" alt="Cogollero App con Ionic/Angular" /> -->
+          <div class="proj-body">
+            <div class="chips">
+              <span class="chip">Ionic</span><span class="chip">Angular</span>
+              <span class="chip">Python</span><span class="chip">MySQL</span>
+            </div>
+            <h3>Cogollero App</h3>
+            <p>Registro geolocalizado, evidencia y recomendaciones para detección temprana de <em>Spodoptera frugiperda</em>.</p>
+            <ul class="list">
+              <li>App móvil + dashboard web.</li>
+              <li>API de predicción (Python) y trazabilidad MySQL.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+    <!-- Proyecto 4 -->
+        <article class="proj">
+          <!-- <img class="proj-img" src="images/cogollero.jpg" alt="Cogollero App con Ionic/Angular" /> -->
+          <div class="proj-body">
+            <div class="chips">
+              <span class="chip">Ionic</span><span class="chip">Angular</span>
+              <span class="chip">Python</span><span class="chip">MySQL</span>
+            </div>
+            <h3>Deteccion de Actividades Vulnerables</h3>
+            <p>Deteccion de Operaciones con actividad vulnerable <em>Antilavado de Dinero</em>.</p>
+            <ul class="list">
+              <li>App móvil + dashboard web.</li>
+              <li>API de predicción (Python) y trazabilidad MySQL.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section alt" aria-labelledby="t-sobremi">
+    <div class="wrap about">
+      <div>
+        <h2 class="title" id="t-sobremi">Sobre mí</h2>
+        <p>
+          Me enfoco en construir interfaces claras y flujos simples, integrando bases de datos
+          y APIs. Disfruto trabajar en equipo y aprender tecnologías que aporten impacto real.
+        </p>
+        <div class="skills">
+          <span class="pill">Angular</span><span class="pill">Ionic</span><span class="pill">JavaScript</span>
+          <span class="pill">PHP</span><span class="pill">MySQL</span><span class="pill">Arduino</span>
+        </div>
+      </div>
+      <div class="note">
+        Disponible para prácticas/estadías y proyectos freelance.
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section" aria-labelledby="t-contacto">
+    <div class="wrap contact">
+      <h2 class="title" id="t-contacto">Contacto</h2>
+      <form class="form" onsubmit="alert('¡Gracias! (demo)'); return false;">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="tu@correo.com" required>
+        <textarea rows="5" placeholder="Cuéntame tu idea..." required></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <small>© <span id="y"></span> María Luisa López Hernández</small>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
